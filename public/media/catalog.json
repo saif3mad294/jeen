@@ -1,0 +1,94 @@
+[
+  {
+    "slug": "hoodie-burgundy",
+    "name": "DNA Hoodie",
+    "color": "Burgundy",
+    "images": {
+      "front": "/media/hoodie-burgundy-front.webp",
+      "back": "/media/hoodie-burgundy-back.webp",
+      "side": "/media/hoodie-burgundy-side.webp",
+      "portrait": "/media/hoodie-burgundy-portrait.webp",
+      "detail": "/media/hoodie-burgundy-detail.webp",
+      "walk": "/media/hoodie-burgundy-walk.webp",
+      "rack": "/media/hoodie-burgundy-rack.webp",
+      "rack-back": "/media/hoodie-burgundy-rack-back.webp"
+    }
+  },
+  {
+    "slug": "hoodie-black",
+    "name": "DNA Hoodie",
+    "color": "Black",
+    "images": {
+      "front": "/media/hoodie-black-front.webp",
+      "back": "/media/hoodie-black-back.webp",
+      "side": "/media/hoodie-black-side.webp",
+      "walk": "/media/hoodie-black-walk.webp",
+      "portrait": "/media/hoodie-black-portrait.webp",
+      "rack": "/media/hoodie-black-rack.webp",
+      "rack-back": "/media/hoodie-black-rack-back.webp"
+    }
+  },
+  {
+    "slug": "hoodie-yellow",
+    "name": "DNA Hoodie",
+    "color": "Yellow",
+    "images": {
+      "front": "/media/hoodie-yellow-front.webp",
+      "back": "/media/hoodie-yellow-back.webp",
+      "side": "/media/hoodie-yellow-side.webp",
+      "portrait": "/media/hoodie-yellow-portrait.webp",
+      "walk": "/media/hoodie-yellow-walk.webp",
+      "angle": "/media/hoodie-yellow-angle.webp",
+      "rack": "/media/hoodie-yellow-rack.webp",
+      "rack-back": "/media/hoodie-yellow-rack-back.webp"
+    }
+  },
+  {
+    "slug": "crewneck-burgundy",
+    "name": "Wordmark Crewneck",
+    "color": "Burgundy",
+    "images": {
+      "front": "/media/crewneck-burgundy-front.webp",
+      "back": "/media/crewneck-burgundy-back.webp",
+      "side": "/media/crewneck-burgundy-side.webp",
+      "rack": "/media/crewneck-burgundy-rack.webp",
+      "rack-back": "/media/crewneck-burgundy-rack-back.webp"
+    }
+  },
+  {
+    "slug": "crewneck-black",
+    "name": "Wordmark Crewneck",
+    "color": "Black",
+    "images": {
+      "front": "/media/crewneck-black-front.webp",
+      "back": "/media/crewneck-black-back.webp",
+      "side": "/media/crewneck-black-side.webp",
+      "rack": "/media/crewneck-black-rack.webp",
+      "rack-back": "/media/crewneck-black-rack-back.webp"
+    }
+  },
+  {
+    "slug": "crewneck-graphite",
+    "name": "Wordmark Crewneck",
+    "color": "Graphite",
+    "images": {
+      "front": "/media/crewneck-graphite-front.webp",
+      "back": "/media/crewneck-graphite-back.webp",
+      "side": "/media/crewneck-graphite-side.webp",
+      "rack": "/media/crewneck-graphite-rack.webp",
+      "rack-back": "/media/crewneck-graphite-rack-back.webp"
+    }
+  },
+  {
+    "slug": "crewneck-yellow",
+    "name": "Wordmark Crewneck",
+    "color": "Yellow",
+    "images": {
+      "front": "/media/crewneck-yellow-front.webp",
+      "back": "/media/crewneck-yellow-back.webp",
+      "side": "/media/crewneck-yellow-side.webp",
+      "rack": "/media/crewneck-yellow-rack.webp",
+      "rack-back": "/media/crewneck-yellow-rack-back.webp"
+    }
+  }
+]
